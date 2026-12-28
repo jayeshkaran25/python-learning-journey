@@ -1,8 +1,10 @@
 # Python Learning Journey 🐍
 
+Hey everyone! I'm Aditya Jayesh Karan, currently pursuing my B.Tech in Computer Science (AI & ML), 1st semester, at a private university in India.
+
 Welcome to my Python Learning Journey!
 
-I'm currently learning Python and using this repository to document my progress, practise coding, strengthen my fundamentals, and build projects along the way.
+I'm using this repository to document my progress, practise coding, strengthen my fundamentals, and build projects along the way.
 
 ## 🎯 Goals
 
@@ -13,7 +15,7 @@ I'm currently learning Python and using this repository to document my progress,
 
 ## 📈 Progress
 
-My progress will be documented regularly as I learn new concepts and complete exercises.
+Follow along as I explore Python, tackle coding challenges, and gradually build projects.
 
 ## 🚀 The Journey
 
