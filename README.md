@@ -19,4 +19,5 @@ Follow along as I explore Python, tackle coding challenges, and gradually build 
 
 ## 🚀 The Journey
 
+Learning Python, one day at a time.
 **Consistency over perfection. One step at a time.**
