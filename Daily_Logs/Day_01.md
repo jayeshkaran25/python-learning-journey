@@ -10,7 +10,10 @@ There are 4 types of function arguments:
 2. Keyword arguments
 3. Required arguments
 4. Variable-lenght-arguments
+
+Here is my code i wrote to practice:
 [View my Python code](../CodewithHarry/Python/functions.py)
+
 Also, i learned about how to locally push changes in github using gitbash, earlier i always used to replace the file. 
 some commands i learned:
 1. pwd - locates where gitbash's directory is currently
