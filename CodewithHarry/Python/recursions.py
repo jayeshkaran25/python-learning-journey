@@ -10,7 +10,8 @@ def factorial(n):
 print(factorial(5)) #Output is 120
 
 #How it works:
-'''When n = 5, if condition is  not satisified so it goes to else and  returns:
+'''
+When n = 5, if condition is  not satisified so it goes to else and  returns:
 5 * factorial(4), now n = 4
 again, if not satisfied so it  will again go to else, and give:
 5 * 4 * factorial(3)
